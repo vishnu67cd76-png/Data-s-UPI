@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Data's UPI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SPLASH SCREEN -->
+  <div class="screen" id="splash">
+    <h1 class="logo">Data's UPI</h1>
+    <p class="tagline">Internet, shared like money.</p>
+  </div>
+
+  <!-- LOGIN -->
+  <div class="screen hidden" id="login">
+    <h2>Enter your number</h2>
+    <input type="text" placeholder="Phone Number" id="phone">
+    <button onclick="goToOTP()">Continue</button>
+  </div>
+
+  <!-- OTP -->
+  <div class="screen hidden" id="otp">
+    <h2>Enter OTP</h2>
+    <input type="password" placeholder="••••••" id="otpInput" maxlength="6">
+    <button onclick="verifyOTP()">Verify</button>
+  </div>
+
+  <!-- HOME -->
+  <div class="screen hidden" id="home">
+    <h2>Hello, Vishnu</h2>
+
+    <p class="data-card">Your Daily Plan <br><b>1.5GB</b></p>
+    <p class="data-card">Remaining Today <br><b id="wallet">1210 MB</b></p>
+
+    <button onclick="openSend()">Send Data</button>
+    <button onclick="openReceive()">Receive Data</button>
+    <button onclick="logout()" class="logoutBtn">Logout</button>
+  </div>
+
+  <!-- SEND -->
+  <div class="screen hidden" id="send">
+    <h2>Send Data</h2>
+    <input type="text" placeholder="Recipient Number" id="sendNumber">
+
+    <h3>Select Amount</h3>
+    <div class="options">
+      <button onclick="selectMB(50, event)">50MB</button>
+      <button onclick="selectMB(100, event)">100MB</button>
+      <button onclick="selectMB(250, event)">250MB</button>
+    </div>
+
+    <input type="text" id="customMB" placeholder="Custom (MB)">
+    <button id="sendBtn" onclick="confirmSend()">Send</button>
+  </div>
+
+  <!-- RECEIVE -->
+  <div class="screen hidden" id="receive">
+    <h2>Receive Data</h2>
+    <p>You have received <b>100MB</b> from a friend.</p>
+    <button onclick="activate()">Activate</button>
+  </div>
+
+  <!-- SUCCESS -->
+  <div class="screen hidden" id="success">
+    <h2>Success!</h2>
+    <p id="successMsg"></p>
+    <button onclick="goHome()">Done</button>
+  </div>
+
+  <!-- HISTORY -->
+  <div class="screen hidden" id="history">
+    <h2>History</h2>
+    <div id="historyList"></div>
+  </div>
+
+  <!-- BOTTOM NAV -->
+  <div id="navbar" class="hidden">
+    <button onclick="goHome()">Home</button>
+    <button onclick="openSend()">Send</button>
+    <button onclick="openReceive()">Receive</button>
+    <button onclick="openHistory()">History</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

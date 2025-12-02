@@ -1,0 +1,188 @@
+/* --- Base Layout --- */
+body {
+  margin: 0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f8f8f8;
+  color: #000;
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 25px;
+  text-align: center;
+  animation: fadeIn 0.3s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Branding --- */
+.logo {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.tagline {
+  margin-top: 10px;
+  font-size: 17px;
+  opacity: 0.55;
+}
+
+/* --- Inputs & Buttons --- */
+input {
+  width: 85%;
+  padding: 14px;
+  margin: 12px 0;
+  font-size: 17px;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  background: #fff;
+  transition: 0.2s ease;
+}
+
+input:focus {
+  border-color: #000;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0,0,0,0.08);
+}
+
+button {
+  margin: 10px;
+  padding: 15px 28px;
+  border: none;
+  background: #000;
+  color: white;
+  font-size: 17px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  width: 85%;
+}
+
+button:hover {
+  background: #222;
+  transform: translateY(-2px);
+}
+
+/* --- Home Data Cards --- */
+.data-info, .data-remaining {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+#home p {
+  background: white;
+  padding: 18px;
+  width: 85%;
+  border-radius: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0px 2px 12px rgba(0,0,0,0.04);
+}
+
+/* --- Send Options Buttons --- */
+.options {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.options button {
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  background: white;
+  color: black;
+  font-size: 15px;
+  transition: 0.2s ease;
+}
+
+.options button:hover {
+  background: #000;
+  color: white;
+}
+
+/* Selected button highlight */
+.selected {
+  background: #000 !important;
+  color: #fff !important;
+  border-color: #000 !important;
+}
+
+/* --- Success Message --- */
+#success p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+/* Bottom Navigation */
+#navbar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #fff;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 0;
+  box-shadow: 0 -2px 12px rgba(0,0,0,0.06);
+}
+
+#navbar button {
+  background: none;
+  color: #000;
+  border: none;
+  font-size: 15px;
+  padding: 8px;
+  width: auto;
+}
+
+#navbar button:hover {
+  color: #444;
+}
+
+/* Data Card */
+.data-card {
+  background: #fff;
+  padding: 18px;
+  width: 85%;
+  border-radius: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0px 2px 12px rgba(0,0,0,0.05);
+  font-size: 17px;
+}
+
+/* History Cards */
+#historyList {
+  width: 90%;
+  margin-top: 15px;
+}
+
+.history-item {
+  background: #fff;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+  text-align: left;
+  font-size: 15px;
+}
+.logoutBtn {
+  background: #ff3b30;
+  margin-top: 20px;
+}
+
+.logoutBtn:hover {
+  background: #d32f25;
+}
